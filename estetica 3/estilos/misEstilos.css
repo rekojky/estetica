@@ -1,0 +1,124 @@
+
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.fondoindex{
+  background-image: url('../imagenes/fondohome.jpg'); 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh; 
+  display: flex;
+  flex-direction: column;
+}
+.fondoquienesSomos {
+  background-image: url('../imagenes/Copilot_20250806_080849.png'); 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh; 
+  display: flex;
+  flex-direction: column;
+}
+.fondoTratamientos {
+   background-image: url('../imagenes/fondo\ azul.jpg'); 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh; 
+  display: flex;
+  flex-direction: column;
+}
+.fondoTratamientos h1 {
+  color: white
+}
+.fondoquienesSomos h1 {
+  color: white; 
+}
+h1 {
+    color: rgb(7, 7, 69);
+    text-align: left;
+    margin: 250px 0 0px 60px;
+    font-size: 2.5em;
+    font-weight: bold;
+}
+hr {
+    margin: 10px 0 10px 60px; 
+    width: 20%;            
+    border: none;
+    border-top: 4px solid #1d53d1; 
+}
+.contenido-principal {
+    font-weight: bold;
+    font-size: 20px;
+  background-color: rgba(255, 255, 255, 0.6);
+  border-radius: 10px;
+  padding: 20px;          
+  text-align: left;
+  width: 40%;
+  margin: 10px 0 20px 40px; 
+  display: block;           
+}
+.contenido-principal p {
+  margin: 0;
+}
+p {
+    color: rgb(7, 7, 69);
+}
+
+
+
+
+
+/* footer */
+.footer {
+  background-color: #14144e;
+  color: white;
+  padding: 40px 20px 20px;
+  font-size: 14px;
+}
+
+.footer-contenedor {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-logo h2 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.footer-nav {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-nav a {
+  color: white;
+  text-decoration: none;
+  margin-bottom: 8px;
+  transition: color 0.3s;
+}
+
+.footer-nav a:hover {
+  color: #ccccff;
+}
+
+.footer-contacto p {
+  margin: 5px 0;
+  color: #ccc;
+}
+
+.footer-copy p{
+  text-align: center;
+  margin-top: 30px;
+  color: white;
+  font-size: 13px;
+}

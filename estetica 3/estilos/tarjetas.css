@@ -1,0 +1,124 @@
+.tarjetasGeneral {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 50px;
+  background-color: #f8f8f8;
+}
+.tarjeta {
+  width: 300px;
+  background-color: white;
+  padding: 20px;
+  margin: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: background-color 0.3s ease;
+}
+
+.tarjeta img {
+  width: 100%;
+  border-radius: 8px;
+}
+.tarjeta h2 {
+    text-align: center;
+    color: rgb(7, 7, 69);
+  margin-top: 10px;
+  font-size: 20px;
+}
+.tarjeta p {
+  font-size: 16px;
+  color: #444;
+}
+.tarjeta a {
+  text-decoration: none;
+  color: inherit; 
+  display: block;
+}
+.tarjeta:hover {
+  background-color: rgba(0, 0, 128, 0.1);
+}
+.infoQuienesSomos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 300px;
+  padding: 60px;
+  background-color: rgba(255, 255, 255, 0.9); 
+  border-radius: 10px;
+  margin: 60px;
+}
+
+.info-img img {
+  max-width: 300px;
+  border-radius: 10px;
+}
+
+.info-texto {
+  flex: 1;
+  min-width: 300px;
+}
+
+.info-texto h2 {
+  color: rgb(7, 7, 69);
+  font-size: 30px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.info-texto p {
+  font-size: 16px;
+  color: #333;
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+/* tratamientos*/
+.Tratamientos {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 50px;
+  background-color: #f8f8f8;
+}
+.bloque-tratamiento {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+   padding: 50px;
+  gap: 300px;
+}
+.bloque-tratamiento h2 {
+  color:rgb(7, 7, 69)
+}
+.bloque-tratamiento p {
+  color:rgb(7, 7, 69)
+}
+/* PRECIOS*/
+.Tratamientos {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  padding: 50px;
+  background-color: #f8f8f8;
+}
+
+.bloque-tratamiento {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.bloque-tratamiento h2 {
+  flex: 1;
+  color: #14144e;
+  font-size: 30px;
+  margin: 100;
+}
+
+.bloque-tratamiento p {
+  flex: 3;
+  font-size: 25PX;
+  line-height: 1.5;
+  margin: 100;
+  color: #14144e;
+}
